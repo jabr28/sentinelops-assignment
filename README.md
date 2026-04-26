@@ -86,16 +86,6 @@ uv add python-dotenv
 
 -----------------------------------------------------------------------------------------------------------------------------------------
 
-
-## How to Run
-
-After setting up the environment:
-
-```bash
-python main.py
-```
-
-
 ## Trade-offs
 
 **Advantages:**
